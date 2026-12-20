@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sales Analytics Dashboard</h1>
+        <p>Track and analyze your business performance</p>
+    </header>
+
+    <main class="container">
+        <section class="cards">
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p id="revenue">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p id="orders">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Products Sold</h3>
+                <p id="products">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Profit</h3>
+                <p id="profit">₹0</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Monthly Sales</h2>
+            <canvas id="salesChart"></canvas>
+<label for="monthFilter">Select Month:</label>
+<select id="monthFilter">
+    <option value="all">All Months</option>
+    <option value="January">January</option>
+    <option value="February">February</option>
+    <option value="March">March</option>
+    <option value="April">April</option>
+    <option value="May">May</option>
+    <option value="June">June</option>
+</select>
+        </section>
+
+
+<section class="panel">
+    <h2>Category-wise Sales</h2>
+    <div class="pie-container">
+        <canvas id="categoryChart"></canvas>
+    </div>
+</section>
+
+
+        <section class="panel">
+            <h2>Sales Records</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Orders</th>
+                        <th>Sales</th>
+                        <th>Profit</th>
+                    </tr>
+                </thead>
+                <tbody id="salesTable"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
